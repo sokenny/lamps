@@ -1,0 +1,156 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "White Light",
+      "price": 89.99,
+      "originalPrice": null,
+      "rating": 5,
+      "category": "Pendant",
+      "description": "Elegant white pendant lamp with minimalist design. Perfect for modern interiors and dining areas.",
+      "features": ["LED Compatible", "Adjustable Height", "Modern Design", "Easy Installation"],
+      "image": "/lamp1.jpeg",
+      "images": [
+        "/lamp1.jpeg",
+        "/lamp1.jpeg",
+        "/lamp1.jpeg"
+      ],
+      "inStock": true,
+      "isNew": false,
+      "onSale": false
+    },
+    {
+      "id": 2,
+      "name": "Blue Light",
+      "price": 94.99,
+      "originalPrice": null,
+      "rating": 5,
+      "category": "Pendant",
+      "description": "Stunning blue gradient pendant lamp with wooden accent. A statement piece for contemporary spaces.",
+      "features": ["Gradient Finish", "Wood Accent", "Premium Materials", "Unique Design"],
+      "image": "/lamp2.jpeg",
+      "images": [
+        "/lamp2.jpeg",
+        "/lamp2.jpeg",
+        "/lamp2.jpeg"
+      ],
+      "inStock": true,
+      "isNew": false,
+      "onSale": false
+    },
+    {
+      "id": 3,
+      "name": "Black Light",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "rating": 4,
+      "category": "Track",
+      "description": "Sleek black track light with adjustable positioning. Ideal for accent lighting and galleries.",
+      "features": ["360° Rotation", "Adjustable Beam", "Track Mount", "Matte Black Finish"],
+      "image": "/lamp3.jpeg",
+      "images": [
+        "/lamp3.jpeg",
+        "/lamp3.jpeg",
+        "/lamp3.jpeg"
+      ],
+      "inStock": true,
+      "isNew": false,
+      "onSale": true
+    },
+    {
+      "id": 4,
+      "name": "Transparent Light",
+      "price": 124.99,
+      "originalPrice": 149.99,
+      "rating": 5,
+      "category": "Pendant",
+      "description": "Classic transparent glass pendant with vintage Edison bulb. Timeless design meets modern functionality.",
+      "features": ["Hand-Blown Glass", "Edison Bulb Included", "Vintage Style", "Premium Quality"],
+      "image": "/lamp1.jpeg",
+      "images": [
+        "/lamp1.jpeg",
+        "/lamp1.jpeg",
+        "/lamp1.jpeg"
+      ],
+      "inStock": true,
+      "isNew": false,
+      "onSale": true
+    },
+    {
+      "id": 5,
+      "name": "Black Light 2",
+      "price": 69.99,
+      "originalPrice": null,
+      "rating": 4,
+      "category": "Track",
+      "description": "Compact black track light with focused beam. Perfect for task lighting and modern spaces.",
+      "features": ["Focused Beam", "Compact Design", "Easy Installation", "Durable Construction"],
+      "image": "/lamp2.jpeg",
+      "images": [
+        "/lamp2.jpeg",
+        "/lamp2.jpeg",
+        "/lamp2.jpeg"
+      ],
+      "inStock": true,
+      "isNew": true,
+      "onSale": false
+    },
+    {
+      "id": 6,
+      "name": "Stick Light",
+      "price": 159.99,
+      "originalPrice": null,
+      "rating": 5,
+      "category": "Linear",
+      "description": "Minimalist linear pendant light with clean lines. Excellent for kitchen islands and dining tables.",
+      "features": ["Linear Design", "Even Light Distribution", "Modern Aesthetic", "Multiple Lengths"],
+      "image": "/lamp3.jpeg",
+      "images": [
+        "/lamp3.jpeg",
+        "/lamp3.jpeg",
+        "/lamp3.jpeg"
+      ],
+      "inStock": false,
+      "isNew": false,
+      "onSale": true
+    },
+    {
+      "id": 7,
+      "name": "Silver Light",
+      "price": 109.99,
+      "originalPrice": null,
+      "rating": 4,
+      "category": "Pendant",
+      "description": "Sophisticated silver pendant with geometric form. Adds elegance to any contemporary interior.",
+      "features": ["Metallic Finish", "Geometric Design", "Premium Materials", "Adjustable Height"],
+      "image": "/lamp1.jpeg",
+      "images": [
+        "/lamp1.jpeg",
+        "/lamp1.jpeg",
+        "/lamp1.jpeg"
+      ],
+      "inStock": true,
+      "isNew": false,
+      "onSale": true
+    },
+    {
+      "id": 8,
+      "name": "Cube Light",
+      "price": 199.99,
+      "originalPrice": 249.99,
+      "rating": 5,
+      "category": "Pendant",
+      "description": "Architectural cube pendant with geometric precision. A bold statement piece for modern spaces.",
+      "features": ["Geometric Form", "Architectural Design", "Premium Construction", "Unique Aesthetic"],
+      "image": "/lamp2.jpeg",
+      "images": [
+        "/lamp2.jpeg",
+        "/lamp2.jpeg",
+        "/lamp2.jpeg"
+      ],
+      "inStock": true,
+      "isNew": false,
+      "onSale": true
+    }
+  ]
+}
